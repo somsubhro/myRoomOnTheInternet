@@ -3,6 +3,8 @@ title: "How can I help?"
 date: 2026-11-25
 ---
 
+> Update, December 3, 2026: Many of the questions I've received are similar, so I'm keeping a running diary of them and how I've answered: [New grad questions: a running diary](https://somsubhro.github.io/myRoomOnTheInternet/2026/12/03/diary-new-grad-qs.html).
+
 If you're a new grad about to enter software right now, I can see how confusing it is.
 
 Everything around you is loud. One post says AI will make junior engineers obsolete. The next says CS degrees are worthless. It's hard to tell what's real, what's foundational, and what's written for clicks. A lot of that noise comes from people like me, already in the industry, who should know better. We stopped being helpful to the people coming in after us. I’m sorry for my part in that, and I’d like to help fix it where I can.
